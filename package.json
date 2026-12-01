@@ -33,7 +33,7 @@
   },
   "devDependencies": {
     "@types/express": "^5.0.6",
-    "@types/node": "^26.4.0",
+    "@types/node": "^26.6.11",
     "esbuild": "^0.28.2",
     "eslint": "10.9.1",
     "prettier": "^3.10.1",
